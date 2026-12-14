@@ -1,16 +1,34 @@
 {
 	"name": "com.azuchan0.noticeme",
 	"displayName": "Notice Me!",
-	"version": "0.1.0",
-	"unity": "6000.0",
-	"description": "Unity package WIP.",
+	"version": "0.2.0",
+	"unity": "6000.3",
+	"description": "Plug-and-play visual and audio feedbacks for Unity. Stack feedbacks (scale punch, shakes, color flash, fade, camera shake, particles, sounds, events) in a FeedbackPlayer and trigger them from UI events or code. Extensible: write your own feedback in a few lines.",
+	"keywords": [
+		"feedback",
+		"juice",
+		"game feel",
+		"ui",
+		"button",
+		"tween",
+		"shake"
+	],
 	"dependencies": {
+		"com.unity.ugui": "2.0.0",
 		"com.unity.test-framework": "1.6.0"
 	},
 	"author": {
 		"name": "azuchan",
 		"url": "https://github.com/azuchan0"
 	},
+	"documentationUrl": "https://github.com/azuchan0/Notice-Me/blob/main/com.azuchan0.noticeme/Documentation~/index.md",
 	"changelogUrl": "https://github.com/azuchan0/Notice-Me/blob/main/com.azuchan0.noticeme/CHANGELOG.md",
+	"samples": [
+		{
+			"displayName": "Button Feedbacks Demo",
+			"description": "A runtime-built UI with one button per built-in feedback, plus a sequenced combo.",
+			"path": "Samples~/ButtonFeedbacks"
+		}
+	],
 	"hideInEditor": false
 }

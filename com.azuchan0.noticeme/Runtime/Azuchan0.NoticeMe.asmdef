@@ -1,6 +1,16 @@
 {
     "name": "Azuchan0.NoticeMe",
-    "references": [],
+    "rootNamespace": "Azuchan0.NoticeMe",
+    "references": [
+        "UnityEngine.UI"
+    ],
     "includePlatforms": [],
-    "excludePlatforms": []
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }

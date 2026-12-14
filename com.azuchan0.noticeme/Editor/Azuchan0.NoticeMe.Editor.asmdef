@@ -1,10 +1,19 @@
 {
     "name": "Azuchan0.NoticeMe.Editor",
+    "rootNamespace": "Azuchan0.NoticeMe.Editor",
     "references": [
-      "Azuchan0.NoticeMe"
+        "Azuchan0.NoticeMe",
+        "UnityEngine.UI"
     ],
     "includePlatforms": [
         "Editor"
     ],
-    "excludePlatforms": []
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }
